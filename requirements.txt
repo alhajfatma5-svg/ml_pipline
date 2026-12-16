@@ -1,0 +1,6 @@
+scikit-learn==1.4.2
+pandas==2.2.2
+numpy==1.26.4
+pyyaml==6.0.1
+joblib==1.4.0
+dvc==3.50.1

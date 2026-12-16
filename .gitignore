@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# DVC
+/data/raw/
+/data/processed/
+/models/
+/reports/
+.dvc/cache/
+.dvc/tmp/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
