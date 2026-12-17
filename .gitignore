@@ -13,6 +13,9 @@ venv/
 .dvc/cache/
 .dvc/tmp/
 
+# pytest
+.pytest_cache/
+
 # IDE / OS
 .vscode/
 .idea/
