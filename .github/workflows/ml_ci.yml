@@ -29,3 +29,9 @@ jobs:
 
       - name: Run tests
         run: pytest -v
+
+      - name: Register model in MLflow
+        run: python -m src.register
+
+      - name: Validate model
+        run: python -m src.validate

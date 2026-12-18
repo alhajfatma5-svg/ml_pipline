@@ -1,11 +1,9 @@
-# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 *.egg-info/
 
-# DVC
 /data/raw/
 /data/processed/
 /models/
@@ -13,10 +11,12 @@ venv/
 .dvc/cache/
 .dvc/tmp/
 
-# pytest
 .pytest_cache/
 
-# IDE / OS
+mlruns/
+mlflow.db
+mlflow.db-journal
+
 .vscode/
 .idea/
 .DS_Store

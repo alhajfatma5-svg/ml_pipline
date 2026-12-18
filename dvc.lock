@@ -61,3 +61,22 @@ stages:
       hash: md5
       md5: f9a29e48fd0bba6083e5da0f109829b0
       size: 150
+  register:
+    cmd: python -m src.register
+    deps:
+    - path: models/model.joblib
+      hash: md5
+      md5: 009a0a55a83ce309c709d69cbd738120
+      size: 3246
+    - path: params.yaml
+      hash: md5
+      md5: c881ab7aab2fade99b1343c88aa982ba
+      size: 104
+    - path: reports/metrics.json
+      hash: md5
+      md5: f9a29e48fd0bba6083e5da0f109829b0
+      size: 150
+    - path: src/register.py
+      hash: md5
+      md5: 012ecea6c0433f75df9096e8b323956b
+      size: 1130
