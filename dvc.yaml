@@ -1,3 +1,4 @@
+
 stages:
   prepare:
     cmd: python src/prepare.py
@@ -31,11 +32,3 @@ stages:
     metrics:
       - reports/metrics.json:
           cache: false
-
-  register:
-    cmd: python -m src.register
-    deps:
-      - src/register.py
-      - models/model.joblib
-      - reports/metrics.json
-      - params.yaml
