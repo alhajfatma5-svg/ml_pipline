@@ -17,6 +17,14 @@ mlruns/
 mlflow.db
 mlflow.db-journal
 
+# Docker
+.env
+.docker/
+
+# Monitoring
+monitoring/current_data.csv
+monitoring/drift_report.html
+
 .vscode/
 .idea/
 .DS_Store

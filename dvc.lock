@@ -39,7 +39,7 @@ stages:
     outs:
     - path: models/model.joblib
       hash: md5
-      md5: 009a0a55a83ce309c709d69cbd738120
+      md5: 35df387e735fa9c0f99bee3a33b537bd
       size: 3246
   evaluate:
     cmd: python src/evaluate.py
@@ -50,7 +50,7 @@ stages:
       size: 24796
     - path: models/model.joblib
       hash: md5
-      md5: 009a0a55a83ce309c709d69cbd738120
+      md5: 35df387e735fa9c0f99bee3a33b537bd
       size: 3246
     - path: src/evaluate.py
       hash: md5
@@ -66,7 +66,7 @@ stages:
     deps:
     - path: models/model.joblib
       hash: md5
-      md5: 009a0a55a83ce309c709d69cbd738120
+      md5: 35df387e735fa9c0f99bee3a33b537bd
       size: 3246
     - path: params.yaml
       hash: md5
@@ -78,5 +78,5 @@ stages:
       size: 150
     - path: src/register.py
       hash: md5
-      md5: 012ecea6c0433f75df9096e8b323956b
-      size: 1130
+      md5: 1e6f69ffaef87dc6b74647603651c18c
+      size: 1181
