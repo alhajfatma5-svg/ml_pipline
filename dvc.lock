@@ -78,5 +78,5 @@ stages:
       size: 150
     - path: src/register.py
       hash: md5
-      md5: 1e6f69ffaef87dc6b74647603651c18c
-      size: 1181
+      md5: 01ef31043b3b9098eddd9f02c5615892
+      size: 9024
