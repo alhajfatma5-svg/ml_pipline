@@ -1,4 +1,3 @@
-
 name: ML Pipeline CI
 
 on:
@@ -12,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      MLFLOW_TRACKING_URI: ${{ secrets.MLFLOW_TRACKING_URI }}
+      MLFLOW_TRACKING_URI: sqlite:///mlflow.db
 
     steps:
       - name: Checkout repository
@@ -40,3 +39,4 @@ jobs:
 
       - name: Validate model
         run: python -m src.validate
+```
