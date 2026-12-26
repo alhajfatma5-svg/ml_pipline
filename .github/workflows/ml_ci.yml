@@ -39,4 +39,3 @@ jobs:
 
       - name: Validate model
         run: python -m src.validate
-```
